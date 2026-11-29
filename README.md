@@ -1,257 +1,319 @@
+# ⚡ GOWTHAM MEKALA
+### Electrical & Electronic Engineering Graduate
+
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=200&section=header&text=GOWTHAM%20MEKALA&fontSize=48&fontColor=ffffff&fontAlignY=55&color=0:020617,50:0F172A,100:0369A1" width="100%" alt="Gowtham Mekala" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=220&section=header&text=GOWTHAM%20MEKALA&fontSize=52&fontColor=FFFFFF&fontAlignY=42&animation=fadeIn&color=0:020617,45:0F172A,100:0369A1" width="100%" alt="Gowtham Mekala engineering portfolio header"/>
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2800&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=Electrical+%26+Electronic+Engineering+Graduate;Systems+Engineering+%7C+Design+Engineering;EV+Systems+%7C+Battery+%7C+Charging;Electrical+Design+%7C+AutoCAD" alt="Engineering focus" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=850&lines=Electrical+%26+Electronic+Engineering+Graduate;EV+Systems+%7C+Battery+Engineering;Electrical+%26+Systems+Design;Power+Electronics+%7C+EV+Charging;AutoCAD+%7C+Engineering+Documentation" alt="Animated engineering specialisations"/>
 </p>
 
 <p align="center">
-  <strong>Electrical & Electronic Engineering Graduate</strong><br />
-  Systems & Design Engineering &nbsp;•&nbsp; EV & Electrified Systems
+  <strong>EV SYSTEMS • ELECTRICAL DESIGN • BATTERY ENGINEERING • SYSTEMS ENGINEERING</strong>
 </p>
 
 <p align="center">
-  <a href="#about">About</a> &nbsp;•&nbsp;
-  <a href="#focus">Focus</a> &nbsp;•&nbsp;
-  <a href="#featured-project">Featured Project</a> &nbsp;•&nbsp;
-  <a href="#toolkit">Toolkit</a> &nbsp;•&nbsp;
-  <a href="#approach">Approach</a> &nbsp;•&nbsp;
-  <a href="#career">Career</a>
+  <a href="#about">ABOUT</a> •
+  <a href="#expertise">EXPERTISE</a> •
+  <a href="#projects">PROJECTS</a> •
+  <a href="#toolkit">TOOLKIT</a> •
+  <a href="#approach">APPROACH</a> •
+  <a href="#career">CAREER</a>
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=38BDF8" width="60%" alt="" />
+  <img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=38BDF8" width="75%" alt=""/>
 </p>
 
 <a id="about"></a>
 
-## About
+## ◈ ABOUT ME
 
-Electrical & Electronic Engineering graduate building practical capability in **systems engineering, electrical design and EV technology**. My academic foundation in electrical systems, electronics and control concepts is applied through project-based work that treats power, control and communication as one integrated system.
+I am an **Electrical & Electronic Engineering graduate** interested in developing practical engineering capabilities across electric vehicle technology, electrical system design, battery systems and systems engineering.
 
-My main portfolio project is a conceptual, system-level design of a **Solar PV-powered EV charging system**, taking a design from requirements and architecture through electrical calculations, CAD drawings, schedules and verification documentation.
+My portfolio focuses on understanding how electrical and electronic subsystems work together — from energy generation and storage to power conversion, distribution, control interfaces and vehicle charging.
 
-I am targeting graduate and entry-level roles in **systems, electrical design, EV and vehicle systems, and CAD / AutoCAD design engineering**.
+Through conceptual engineering projects, I explore the complete design process:
 
-<a id="focus"></a>
+- Translating system needs into engineering requirements.
+- Developing electrical architectures and subsystem interfaces.
+- Performing engineering calculations and design analysis.
+- Preparing AutoCAD drawings and technical schedules.
+- Structuring engineering documentation and verification activities.
 
-## Engineering Focus
+I am particularly interested in the intersection of **EV technology, battery engineering, power electronics and integrated electrical systems**.
+
+<a id="expertise"></a>
+
+## ◈ ENGINEERING EXPERTISE
 
 <table>
-  <tr>
-    <td width="33%" valign="top">
-      <strong>EV & Vehicle Systems</strong><br /><br />
-      EV electrical architecture<br />
-      High-voltage systems<br />
-      EV battery systems<br />
-      BMS concepts<br />
-      Charging infrastructure<br />
-      Power / control interfaces
-    </td>
-    <td width="33%" valign="top">
-      <strong>Electrical Design</strong><br /><br />
-      Electrical architecture<br />
-      Electrical layouts<br />
-      Single-line diagrams<br />
-      Electrical calculations<br />
-      Cable / equipment schedules<br />
-      Power systems concepts
-    </td>
-    <td width="33%" valign="top">
-      <strong>Systems Engineering</strong><br /><br />
-      Requirements<br />
-      System architecture<br />
-      Interface definition<br />
-      Technical documentation<br />
-      Design review<br />
-      Verification
-    </td>
-  </tr>
+<tr>
+<td width="33%" valign="top">
+
+### ⚡ EV & Vehicle Systems
+
+- EV electrical architecture
+- High-voltage systems
+- Battery pack fundamentals
+- BMS concepts
+- EV charging systems
+- Vehicle electrical interfaces
+- Power distribution
+
+</td>
+<td width="33%" valign="top">
+
+### 🔋 Electrical & Energy Design
+
+- Electrical system design
+- Solar PV systems
+- Battery energy storage
+- Power conversion concepts
+- Single-line diagrams
+- Electrical calculations
+- Cable and equipment schedules
+
+</td>
+<td width="33%" valign="top">
+
+### ⚙️ Systems Engineering
+
+- Requirements engineering
+- System architecture
+- Interface definition
+- Technical documentation
+- Design reviews
+- Requirements traceability
+- Verification planning
+
+</td>
+</tr>
 </table>
 
-<a id="featured-project"></a>
+<a id="projects"></a>
 
-## Featured Engineering Project
+## ◈ FEATURED ENGINEERING PROJECTS
 
-### ☀️ Solar EV Charging System Design
+Engineering projects focused on electrical architecture, energy integration, EV systems and technical design documentation.
+
+### 01 — ☀️ Solar EV Charging System Design
 
 <p>
-  <strong>Solar PV • BESS • EV Charging • Electrical Design • CAD • Systems Engineering</strong>
+  <img src="https://img.shields.io/badge/SOLAR%20PV-F59E0B?style=for-the-badge" alt="Solar PV"/>
+  <img src="https://img.shields.io/badge/BATTERY%20STORAGE-7C3AED?style=for-the-badge" alt="Battery storage"/>
+  <img src="https://img.shields.io/badge/EV%20CHARGING-0369A1?style=for-the-badge" alt="EV charging"/>
 </p>
 
-A conceptual, system-level engineering design for a Solar PV-powered EV charging system. It integrates renewable generation, battery energy storage, EV charging infrastructure and electrical distribution, supported by structured engineering documentation.
+A conceptual system-level engineering design integrating solar photovoltaic generation, battery energy storage and EV charging infrastructure.
+
+**Engineering scope**
+- Solar PV system sizing and energy calculations.
+- Battery Energy Storage System (BESS) architecture.
+- EV charging infrastructure and power-flow concepts.
+- Electrical distribution and protection concepts.
+- System interfaces and design documentation.
+
+**Engineering deliverables**
+- System architecture and design basis.
+- Electrical calculations and supporting workbooks.
+- Single-line diagrams and AutoCAD drawings.
+- Cable schedules and Bill of Materials.
+- Requirements and verification records.
 
 <p align="center">
   <a href="https://github.com/GowthamMekala/Solar_EV_Charging_System_Design">
-    <img src="https://img.shields.io/badge/VIEW%20PROJECT%20REPOSITORY-0F172A?style=for-the-badge&logo=github&logoColor=38BDF8" alt="View project repository" />
+    <img src="https://img.shields.io/badge/EXPLORE%20PROJECT-0F172A?style=for-the-badge&logo=github&logoColor=38BDF8" alt="Explore Solar EV Charging project"/>
   </a>
 </p>
 
-**System concept**
+---
 
-<p align="center">
-  <img src="https://img.shields.io/badge/SOLAR%20PV-F59E0B?style=flat-square" alt="Solar PV" />
-  <img src="https://img.shields.io/badge/→-0F172A?style=flat-square" alt="to" />
-  <img src="https://img.shields.io/badge/POWER%20CONVERSION-0369A1?style=flat-square" alt="Power conversion" />
-  <img src="https://img.shields.io/badge/→-0F172A?style=flat-square" alt="to" />
-  <img src="https://img.shields.io/badge/BESS%20%2F%20EV%20CHARGER-7C3AED?style=flat-square" alt="BESS / EV charger" />
-  <img src="https://img.shields.io/badge/→-0F172A?style=flat-square" alt="to" />
-  <img src="https://img.shields.io/badge/EV%20BATTERY-16A34A?style=flat-square" alt="EV battery" />
+### 02 — 🔋 EV High-Voltage Battery & Vehicle Electrical System Design
+
+<p>
+  <img src="https://img.shields.io/badge/EV%20BATTERY-7C3AED?style=for-the-badge" alt="EV battery"/>
+  <img src="https://img.shields.io/badge/HIGH%20VOLTAGE-DC2626?style=for-the-badge" alt="High voltage"/>
+  <img src="https://img.shields.io/badge/ELECTRICAL%20DESIGN-0369A1?style=for-the-badge" alt="Electrical design"/>
 </p>
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <strong>Engineering scope</strong><br /><br />
-      Solar PV generation<br />
-      Battery energy storage (BESS)<br />
-      EV charging architecture<br />
-      Electrical distribution<br />
-      System interfaces<br />
-      Protection concepts<br />
-      Power-flow architecture
-    </td>
-    <td width="50%" valign="top">
-      <strong>Deliverables</strong><br /><br />
-      Electrical calculations<br />
-      System architecture<br />
-      Single-line diagrams<br />
-      CAD / AutoCAD drawings<br />
-      Cable schedules<br />
-      Bill of Materials<br />
-      Requirements and verification records
-    </td>
-  </tr>
-</table>
+A conceptual EV engineering project exploring battery pack architecture and high-voltage vehicle electrical distribution.
 
-**Capabilities demonstrated**
+**Engineering scope**
+- EV battery pack configuration and calculations.
+- High-voltage electrical architecture.
+- Battery Management System (BMS) interfaces.
+- Contactor and pre-charge circuit concepts.
+- High-voltage junction box architecture.
+- Vehicle electrical subsystem interfaces.
 
-| Capability | Evidenced by |
-|---|---|
-| Systems thinking | Requirements, architecture and subsystem interfaces |
-| Electrical design | Calculations, distribution design and single-line diagrams |
-| EV systems understanding | Charging path and EV battery integration |
-| Energy system integration | Solar PV and BESS power-flow design |
-| CAD and documentation | AutoCAD drawings, cable schedules and BOM |
-| Verification | Requirements-based design review |
+**Engineering deliverables**
+- Battery design calculations.
+- High-voltage architecture documentation.
+- AutoCAD electrical drawings.
+- Engineering registers and Bill of Materials.
+- Technical engineering report.
 
-> **Project status:** Conceptual / portfolio-level engineering design. Implementation would require detailed engineering, protection coordination, safety studies, approvals and site-specific validation.
+<p align="center">
+  <a href="https://github.com/GowthamMekala/EV-High-Voltage-Battery-and-Vehicle-Electrical-System-Design">
+    <img src="https://img.shields.io/badge/EXPLORE%20PROJECT-0F172A?style=for-the-badge&logo=github&logoColor=38BDF8" alt="Explore EV battery project"/>
+  </a>
+</p>
+
+---
+
+### 03 — 🚗 Integrated EV Battery Thermal Management & Powertrain Simulation
+
+<p>
+  <img src="https://img.shields.io/badge/PLANNED%20DEVELOPMENT-64748B?style=for-the-badge" alt="Planned development"/>
+  <img src="https://img.shields.io/badge/MATLAB%20%2F%20SIMULINK-EA580C?style=for-the-badge" alt="MATLAB and Simulink"/>
+  <img src="https://img.shields.io/badge/THERMAL%20ENGINEERING-0891B2?style=for-the-badge" alt="Thermal engineering"/>
+</p>
+
+An upcoming integrated EV engineering project intended to extend battery electrical design into thermal engineering, powertrain modelling and vehicle electrical integration.
+
+**Planned engineering scope**
+- Battery thermal management system design.
+- Battery heat generation and heat transfer analysis.
+- BMS and battery performance modelling.
+- MATLAB/Simulink battery modelling.
+- Motor, inverter and EV powertrain simulation.
+- Regenerative braking analysis.
+- HV/LV wiring architecture.
+- Cable sizing and protection methodology.
+
+**Planned deliverables**
+- System requirements and architecture.
+- Battery electrical and thermal calculations.
+- MATLAB/Simulink simulation models.
+- HV/LV wiring diagrams.
+- Cable and equipment schedules.
+- Verification plan and engineering report.
+
+<p align="center">
+  <img src="https://img.shields.io/badge/DEVELOPMENT%20ROADMAP-0F172A?style=flat-square" alt="Development roadmap"/>
+</p>
+
+<p align="center">
+  BATTERY DESIGN → THERMAL MODELLING → POWERTRAIN SIMULATION → ELECTRICAL INTEGRATION
+</p>
+
+> Project status: Planned development. Models, calculations, drawings and verification evidence will be added as the project progresses.
 
 <a id="toolkit"></a>
 
-## Technical Toolkit
+## ◈ TECHNICAL TOOLKIT
 
-<p align="center">
-  <img src="https://img.shields.io/badge/AutoCAD-1F6FEB?style=flat-square&logo=autodesk&logoColor=white" alt="AutoCAD" />
-  <img src="https://img.shields.io/badge/Electrical%20Design-0F766E?style=flat-square" alt="Electrical Design" />
-  <img src="https://img.shields.io/badge/Systems%20Engineering-0891B2?style=flat-square" alt="Systems Engineering" />
-  <img src="https://img.shields.io/badge/System%20Architecture-0F172A?style=flat-square" alt="System Architecture" />
+### Engineering & Design
+
+<p>
+  <img src="https://img.shields.io/badge/AutoCAD-1F6FEB?style=for-the-badge&logo=autodesk&logoColor=white" alt="AutoCAD"/>
+  <img src="https://img.shields.io/badge/Electrical%20Design-0F766E?style=for-the-badge" alt="Electrical design"/>
+  <img src="https://img.shields.io/badge/System%20Architecture-0F172A?style=for-the-badge" alt="System architecture"/>
 </p>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/EV%20Systems-16A34A?style=flat-square" alt="EV Systems" />
-  <img src="https://img.shields.io/badge/EV%20Charging-16A34A?style=flat-square" alt="EV Charging" />
-  <img src="https://img.shields.io/badge/Battery%20Systems-7C3AED?style=flat-square" alt="Battery Systems" />
-  <img src="https://img.shields.io/badge/BESS-7C3AED?style=flat-square" alt="BESS" />
-  <img src="https://img.shields.io/badge/Solar%20PV-F59E0B?style=flat-square" alt="Solar PV" />
+### EV & Energy Systems
+
+<p>
+  <img src="https://img.shields.io/badge/EV%20Systems-16A34A?style=for-the-badge" alt="EV systems"/>
+  <img src="https://img.shields.io/badge/Battery%20Systems-7C3AED?style=for-the-badge" alt="Battery systems"/>
+  <img src="https://img.shields.io/badge/EV%20Charging-0369A1?style=for-the-badge" alt="EV charging"/>
+  <img src="https://img.shields.io/badge/Solar%20PV-F59E0B?style=for-the-badge" alt="Solar PV"/>
+  <img src="https://img.shields.io/badge/BESS-7C3AED?style=for-the-badge" alt="BESS"/>
 </p>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Technical%20Documentation-334155?style=flat-square" alt="Technical Documentation" />
-  <img src="https://img.shields.io/badge/Requirements%20%26%20Verification-334155?style=flat-square" alt="Requirements and Verification" />
+### Simulation & Development
+
+<p>
+  <img src="https://img.shields.io/badge/MATLAB-Developing%20Skills-EA580C?style=for-the-badge&logo=mathworks&logoColor=white" alt="MATLAB developing skills"/>
+  <img src="https://img.shields.io/badge/Simulink-Learning-EA580C?style=for-the-badge" alt="Simulink learning"/>
+  <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" alt="Excel"/>
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
 </p>
+
+*Skills and tools are presented according to current project evidence and ongoing development.*
 
 <a id="approach"></a>
 
-## Engineering Approach
+## ◈ ENGINEERING APPROACH
 
-<table>
-  <tr>
-    <td align="center" width="20%" valign="top">
-      <strong>01<br />Understand</strong><br /><br />
-      <sub>Define requirements, constraints and functions.</sub>
-    </td>
-    <td align="center" width="20%" valign="top">
-      <strong>02<br />Architect</strong><br /><br />
-      <sub>Structure the system and its interfaces.</sub>
-    </td>
-    <td align="center" width="20%" valign="top">
-      <strong>03<br />Design</strong><br /><br />
-      <sub>Develop electrical design and CAD layouts.</sub>
-    </td>
-    <td align="center" width="20%" valign="top">
-      <strong>04<br />Document</strong><br /><br />
-      <sub>Produce drawings, schedules and records.</sub>
-    </td>
-    <td align="center" width="20%" valign="top">
-      <strong>05<br />Verify</strong><br /><br />
-      <sub>Review the design against requirements.</sub>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <img src="https://img.shields.io/badge/01-UNDERSTAND-0F172A?style=for-the-badge" alt="Understand"/>
+  <img src="https://img.shields.io/badge/02-ARCHITECT-0F766E?style=for-the-badge" alt="Architect"/>
+  <img src="https://img.shields.io/badge/03-DESIGN-0369A1?style=for-the-badge" alt="Design"/>
+</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/04-DOCUMENT-7C3AED?style=for-the-badge" alt="Document"/>
+  <img src="https://img.shields.io/badge/05-VERIFY-16A34A?style=for-the-badge" alt="Verify"/>
+</p>
 
-<p align="center"><em>Think in systems. Design with structure. Document with clarity.</em></p>
-
-## Engineering Domains
-
-| Domain | Focus |
+| Stage | Engineering activity |
 |---|---|
-| Electrical Engineering | Electrical architecture, layouts, diagrams |
-| EV Systems | Vehicle electrical systems, charging |
-| Battery Systems | Battery architecture, BMS concepts |
-| Energy Systems | Solar PV, BESS |
-| CAD | AutoCAD technical drawings |
-| Systems Engineering | Requirements, interfaces, architecture |
-| Documentation | Schedules, technical records |
-| Verification | Requirements-based review |
+| 01. Understand | Define requirements, functions and constraints |
+| 02. Architect | Structure subsystems and interfaces |
+| 03. Design | Develop calculations, electrical designs and CAD drawings |
+| 04. Document | Prepare schedules, technical records and reports |
+| 05. Verify | Review design outputs against requirements |
 
-## Education
+<p align="center">
+  <em>Think in systems. Design with structure. Document with clarity.</em>
+</p>
 
-**Bachelor's Degree in Electrical & Electronic Engineering**<br />
+## ◈ ENGINEERING DOMAINS
+
+| Domain | Technical interests |
+|---|---|
+| EV Engineering | Vehicle electrical architecture and charging |
+| Battery Engineering | Battery pack design and BMS concepts |
+| Thermal Engineering | Battery cooling and heat transfer |
+| Power Electronics | Power conversion, inverters and motor systems |
+| Electrical Design | Distribution, schematics and AutoCAD |
+| Energy Systems | Solar PV and battery storage |
+| Systems Engineering | Requirements, architecture and interfaces |
+| Verification | Traceability and engineering design review |
+
+## ◈ EDUCATION
+
+**Bachelor's Degree in Electrical & Electronic Engineering**
+
 Aditya College of Engineering
 
-Coursework foundation in electrical systems, electronics, engineering design, and control and systems concepts.
-
-## Engineering Portfolio
-
-I am building a portfolio of practical, system-level engineering work across electrical design, EV systems, battery systems, charging infrastructure, solar PV, energy storage, AutoCAD and systems engineering.
-
-**Current featured work:** [Solar EV Charging System Design](https://github.com/GowthamMekala/Solar_EV_Charging_System_Design) — Solar PV → BESS → EV charging → EV battery
+Academic foundation in electrical systems, electronics, engineering design, control concepts and related engineering principles.
 
 <a id="career"></a>
 
-## Career Direction
+## ◈ CAREER DIRECTION
 
-I am looking to start my engineering career in roles such as:
+Interested in graduate and entry-level opportunities across:
 
 - Systems Engineer
-- Design Engineer
+- Graduate Electrical Engineer
 - Electrical Design Engineer
 - EV Systems Engineer
-- Vehicle Electrical / Systems Engineer
+- Vehicle Electrical Systems Engineer
 - CAD / AutoCAD Design Engineer
 
-I want to contribute to teams where electrical systems, electronics, vehicle technology, CAD and systems engineering come together to solve practical problems, and to keep developing my skills through hands-on engineering work.
+I am interested in contributing to engineering teams working on electrical systems, electrified vehicles, battery technologies, power systems and integrated engineering design.
 
-### Open To Opportunities
+## ◈ GITHUB ACTIVITY
 
 <p align="center">
-  <img src="https://img.shields.io/badge/SYSTEMS%20ENGINEERING-0F172A?style=flat-square" alt="Systems Engineering" />
-  <img src="https://img.shields.io/badge/DESIGN%20ENGINEERING-0F172A?style=flat-square" alt="Design Engineering" />
-  <img src="https://img.shields.io/badge/ELECTRICAL%20DESIGN-0F766E?style=flat-square" alt="Electrical Design" />
-  <img src="https://img.shields.io/badge/CAD%20%2F%20AUTOCAD-1F6FEB?style=flat-square" alt="CAD / AutoCAD" />
+  <img src="https://github-readme-stats.vercel.app/api?username=GowthamMekala&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" height="165" alt="GitHub contribution statistics"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=GowthamMekala&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Most used GitHub languages"/>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/EV%20SYSTEMS-16A34A?style=flat-square" alt="EV Systems" />
-  <img src="https://img.shields.io/badge/VEHICLE%20SYSTEMS-0369A1?style=flat-square" alt="Vehicle Systems" />
-  <img src="https://img.shields.io/badge/BATTERY%20SYSTEMS-7C3AED?style=flat-square" alt="Battery Systems" />
-  <img src="https://img.shields.io/badge/CHARGING%20INFRASTRUCTURE-0284C7?style=flat-square" alt="Charging Infrastructure" />
+  <img src="https://streak-stats.demolab.com?user=GowthamMekala&theme=tokyonight&hide_border=true" width="75%" alt="GitHub contribution streak"/>
 </p>
 
+## ◈ CONNECT & EXPLORE
+
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=38BDF8" width="60%" alt="" />
+  <a href="https://github.com/GowthamMekala">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile"/>
+  </a>
+  <!-- Add a verified LinkedIn profile URL here -->
 </p>
 
 <p align="center">
@@ -259,9 +321,9 @@ I want to contribute to teams where electrical systems, electronics, vehicle tec
 </p>
 
 <p align="center">
-  <sub>Building practical engineering capability through systems thinking and technical design.</sub>
+  <em>Building engineering capability through practical projects, systems thinking and continuous learning.</em>
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=90&section=footer&color=0:0369A1,100:38BDF8" width="100%" alt="" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=110&section=footer&color=0:0369A1,100:020617" width="100%" alt="Engineering portfolio footer"/>
 </p>
